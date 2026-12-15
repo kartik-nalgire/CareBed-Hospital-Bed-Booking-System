@@ -38,7 +38,7 @@ A web-based Hospital Bed Booking System developed using PHP and MySQL.
 
    php -S localhost:8000
 
-6. Open http://localhost:8000
+6. Open http://localhost:8001
 
 ## Author
 Kartik Nalgire

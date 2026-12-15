@@ -1,0 +1,78 @@
+
+<?php
+session_start();
+
+if (!isset($_SESSION["admin_id"])) {
+    header("Location: login.php");
+    exit;
+}
+
+require_once("../config/database.php");
+
+$result = $conn->query("SELECT * FROM beds ORDER BY id DESC");
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Beds - CareBed Admin</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>CareBed Admin</h2>
+    <nav>
+        <a href="dashboard.php">Dashboard</a>
+        <a href="patients.php">Patients</a>
+        <a href="bookings.php">Bookings</a>
+        <a href="logout.php">Logout</a>
+    </nav>
+</header>
+
+<section class="beds">
+    <h2>Manage Hospital Beds</h2>
+
+    <div style="overflow-x:auto;">
+        <table border="1" cellpadding="12" cellspacing="0"
+               style="width:100%; background:white;">
+
+            <tr>
+                <th>ID</th>
+                <th>Bed Number</th>
+                <th>Ward Type</th>
+                <th>Price Per Day</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+
+            <?php while ($bed = $result->fetch_assoc()): ?>
+            <tr>
+                <td><?php echo (int)$bed["id"]; ?></td>
+                <td><?php echo htmlspecialchars($bed["bed_number"]); ?></td>
+                <td><?php echo htmlspecialchars($bed["ward_type"]); ?></td>
+                <td>₹<?php echo htmlspecialchars($bed["price_per_day"]); ?></td>
+                <td><?php echo htmlspecialchars($bed["status"]); ?></td>
+                <td>
+                    
+            <a href="edit_bed.php?id=<?php echo (int)$bed['id']; ?>">
+    Edit
+</a>
+<br><br>    
+    <form action="delete_bed.php" method="POST"
+          onsubmit="return confirm('Are you sure you want to delete this bed?');">
+        <input type="hidden" name="bed_id"
+               value="<?php echo (int)$bed['id']; ?>">
+        <button type="submit">Delete</button>
+    </form>
+</td>
+            </tr>
+            <?php endwhile; ?>
+
+        </table>
+    </div>
+</section>
+
+</body>
+</html>

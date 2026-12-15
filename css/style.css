@@ -1,0 +1,295 @@
+
+/* ==============================
+   CAREBED - HOSPITAL BOOKING SYSTEM
+   Professional Responsive Design
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f8fb;
+    color: #243447;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: #ffffff;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+header h2 {
+    color: #087e8b;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #243447;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #087e8b;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 420px;
+    background: linear-gradient(120deg, #087e8b, #24a6a8);
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    max-width: 600px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background: #087e8b;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #065e68;
+    transform: translateY(-2px);
+}
+
+button {
+    background: #087e8b;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #065e68;
+}
+
+/* Beds Section */
+
+.beds {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.beds h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+    color: #087e8b;
+}
+
+.bed-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.bed-card {
+    background: white;
+    width: 280px;
+    padding: 30px 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.bed-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+.bed-card h3 {
+    color: #087e8b;
+    margin-bottom: 15px;
+}
+
+/* Dashboard */
+
+.dashboard-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 45px auto;
+}
+
+.dashboard-container > h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #087e8b;
+    font-size: 30px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    border-top: 4px solid #087e8b;
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+.dashboard-card h3 {
+    color: #087e8b;
+    margin-bottom: 12px;
+}
+
+.dashboard-card h2 {
+    color: #243447;
+    font-size: 32px;
+}
+
+.dashboard-card p {
+    color: #666;
+    margin-bottom: 18px;
+}
+
+.dashboard-card a {
+    display: inline-block;
+    text-decoration: none;
+    background: #087e8b;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.dashboard-card a:hover {
+    background: #065e68;
+}
+
+/* Forms */
+
+form {
+    max-width: 450px;
+    margin: 20px auto;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #d5dfe5;
+    border-radius: 7px;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #087e8b;
+    box-shadow: 0 0 5px rgba(8,126,139,0.2);
+}
+
+/* Footer */
+
+footer {
+    background: #243447;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 45px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .dashboard-container {
+        width: 94%;
+    }
+
+    .beds {
+        padding: 40px 5%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bed-card {
+        width: 100%;
+    }
+}

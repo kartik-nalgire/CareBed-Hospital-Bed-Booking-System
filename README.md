@@ -1,25 +1,26 @@
+
 # CareBed – Hospital Bed Booking System
 
-A web-based Hospital Bed Booking System developed using PHP and MySQL.
+CareBed is a web-based hospital bed booking system that allows patients to view available beds and book them online. It also provides an admin panel to manage beds, patients, and bookings.
+
+## Live Demo
+https://carebedkartik.infinityfreeapp.com
 
 ## Features
 
 ### Patient Module
-- Patient Registration and Login
-- Patient Dashboard
+- Patient Registration & Login
 - View Available Beds
 - Book Hospital Beds
-- View and Cancel Bookings
+- View Booking History
 - Manage Profile
-- Change Password
 
 ### Admin Module
-- Admin Login
-- Admin Dashboard
+- Admin Login & Dashboard
+- Add, Edit & Delete Beds
 - Manage Patients
-- Add, Edit and Delete Beds
 - Manage Bookings
-- Confirm or Cancel Bookings
+- Update Booking Status
 
 ## Technologies Used
 - PHP
@@ -28,24 +29,34 @@ A web-based Hospital Bed Booking System developed using PHP and MySQL.
 - CSS3
 - JavaScript
 
-## Installation
+## Database
+- Patients
+- Beds
+- Bookings
+- Admins
 
-1. Clone the repository.
-2. Create a MySQL database named `hospital_booking`.
-3. Create the required database tables.
-4. Configure `config/database.php`.
-5. Start PHP server:
-
-   php -S localhost:8000
-
-6. Open http://localhost:8001
-
-## Author
-Kartik Nalgire
-
-GitHub: https://github.com/kartik-nalgire
+## Project Structure
+```text
+CareBed/
+├── admin/
+├── patient/
+├── config/
+├── css/
+├── js/
+├── index.php
+└── README.md
+```
 
 ## Future Improvements
-- AWS Deployment
-- Improved Security
-- Responsive UI Enhancements
+- AWS Cloud Deployment (EC2)
+- AWS RDS Integration
+- SSL Security
+- Online Payment Integration
+- Email Notifications
+- Real-Time Bed Availability
+
+## Author
+**Kartik Rajkumar Nalgire**
+
+- GitHub: https://github.com/kartik-nalgire
+- LinkedIn: https://www.linkedin.com/in/kartiknalgire

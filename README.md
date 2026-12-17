@@ -60,3 +60,8 @@ CareBed/
 
 - GitHub: https://github.com/kartik-nalgire
 - LinkedIn: https://www.linkedin.com/in/kartiknalgire
+
+## Screenshots
+
+### Homepage
+![CareBed Homepage](Homepage.png)
